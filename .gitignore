@@ -1,0 +1,27 @@
+# Build artifacts
+dist/
+build/
+*.spec
+
+# Large binaries
+*.zip
+*.exe
+*.dmg
+*.pkg
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Tools
+.tools/
+
+# OS
+.DS_Store
+Thumbs.db
